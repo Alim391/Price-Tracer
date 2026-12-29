@@ -13,3 +13,13 @@
 - BeautifulSoup4
 - SQLite3
 
+## Как запустить
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python parser.py
+```
+
+Файл `currency_tracker.db` создаётся автоматически при первом запуске.
